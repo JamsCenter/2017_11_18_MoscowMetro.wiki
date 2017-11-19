@@ -10,5 +10,5 @@
 - UVC
 
 ## Contact me
-[![](https://www.facebook.com/photo.php?fbid=10214936340031673&set=a.1746723677580.2098838.1523442380&type=3)](http://www.jams.center/contact)
+[![](https://scontent-arn2-1.xx.fbcdn.net/v/t1.0-9/23754973_10214936340031673_94190270321766690_n.jpg?oh=0e66618167bcdb9383de4fa22f85740f&oe=5AA2B99C)](http://www.jams.center/contact)
 Éloi Strée - eloi@jams.center - 0032 488 757 684
