@@ -3,9 +3,18 @@
 ## What is a hackathon 
 "A hackathon is an event gathering people to create viable (in this case technological) solutions to problems in a short time - in this case public transport problems in Moscow. Y4PT organise global hackathons - gatherinf young developers from all over the world to join forces and bring different perspectives. Its a powerful thing in this time of weedy parochialism!" by [Laura Trevail](https://www.facebook.com/lhtrevail?fref=ufi) ([Source](https://www.facebook.com/lhtrevail/posts/10156258382552662?comment_id=10156259528012662&notif_id=1511441187514781&notif_t=feed_comment_reply))
 
+## Winners
+### Portunhol (EZ-Color)
 ![1er winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_1.jpg?raw=true)
+Color coding software and hardware solution to help the guidance and management of crowds
+ 
+### Selling Red (Gamification system of Metro)
 ![2st winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_2.jpg?raw=true)
-![4th winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_3.jpg?raw=true)
+An extended version of the current app from Moscow Metro, one solution for: Feedback, Q&A between Metro Employees and passangers, Gamification, Loyalty benefits, Merchandise, Lost & Found.
+
+### Pomoshnik
+![3th winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_3.jpg?raw=true)
+ A special chatbot assistant and information guide for crowd management.
 
 ## Inellipse 
 
