@@ -5,7 +5,7 @@
 
 [![](http://img.youtube.com/vi/3t3KOw-XuKo/0.jpg)](https://www.youtube.com/watch?v=3t3KOw-XuKo&index=1&list=PLTFXrECXb08Z9S7xteOvuJQpL8sxMYeCq)
 
-[Ion Morozan Trailer](https://www.facebook.com/ion.morozan/posts/1733778856666509
+[Ion Morozan Trailer](https://www.facebook.com/ion.morozan/posts/1733778856666509)
 
 
 
