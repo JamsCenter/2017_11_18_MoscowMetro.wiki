@@ -4,7 +4,7 @@
 [#Y4PTHackathon #MoscowMetro](https://twitter.com/search?q=y4pthackathon%20moscow&src=typd)             
 
 ## 1er Potunhol
-[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/1_Final.jpg?raw=true)](#)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/1_Final.jpg?raw=true)](https://youtu.be/hv0MOdfbOik)
 Andre - Luis - Bernard - Fernando - Esteven - Vreixo
 
 ## 2nd Selling Red
@@ -12,11 +12,11 @@ Andre - Luis - Bernard - Fernando - Esteven - Vreixo
 Guseym - Nik - Stas - Dmitry -Vladislav
 
 ## 3rd Pomoshnik
-[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/3_Final.jpg?raw=true)](#)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/3_Final.jpg?raw=true)](https://youtu.be/WOi282-hkU8)
 Ion - Sabin - Recardo - Marium - Emma - Stephen - Uli
 
 ## INELLIPSE
-[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_INELLIPSE.jpg?raw=true)](#)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_INELLIPSE.jpg?raw=true)](https://youtu.be/ynriP5-m3YY)
 Igor - Blagoico
 
 ## Team ISD
