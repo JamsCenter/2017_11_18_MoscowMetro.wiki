@@ -6,15 +6,15 @@
 
 ## Winners
 ### Portunhol (EZ-Color)
-![1er winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_1.jpg?raw=true)
+[![1er winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_1.jpg?raw=true)](https://youtu.be/hv0MOdfbOik)
 Color coding software and hardware solution to help the guidance and management of crowds
  
 ### Selling Red 
-![2st winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_2.jpg?raw=true)
+[![2st winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_2.jpg?raw=true)](https://youtu.be/1sx5cf2FZtc)
 An extended version of the current app from Moscow Metro, one solution for: Feedback, Q&A between Metro Employees and passangers, Gamification, Loyalty benefits, Merchandise, Lost & Found.
 
 ### Pomoshnik 
-![3th winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_3.jpg?raw=true)
+[![3th winner](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Winner_3.jpg?raw=true)](https://youtu.be/WOi282-hkU8)
  A special chatbot assistant and information guide for crowd management.
 
 ### 360
