@@ -18,8 +18,8 @@ An extended version of the current app from Moscow Metro, one solution for: Feed
  A special chatbot assistant and information guide for crowd management.
 
 ### 360
-[![](https://pbs.twimg.com/media/DPFwhizXUAA0tq2.jpg:large)](https://twitter.com/JamsCenter/status/932650388817313792)
-- at [Final day](https://twitter.com/JamsCenter/status/932650388817313792)
+[![](https://pbs.twimg.com/media/DPFwhizXUAA0tq2.jpg:large)](https://www.facebook.com/photo.php?fbid=10214946426563830&set=pcb.10214946430283923&type=3&theater)
+- at [Final day](https://www.facebook.com/photo.php?fbid=10214946426563830&set=pcb.10214946430283923&type=3&theater)
 - at [Urban Transport](https://www.facebook.com/photo.php?fbid=10214960805403292&set=pcb.10214960967487344&type=3&theater-)
 - at [Moscow Metro Hackathon](https://www.facebook.com/photo.php?fbid=10214960805403292&set=pcb.10214960967487344&type=3&theater-)
 - at [Urban Transport](https://www.facebook.com/photo.php?fbid=10214960800003157&set=pcb.10214960967487344&type=3&theater)
