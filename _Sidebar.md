@@ -32,7 +32,7 @@ John - Silvio - Massimo - Ignacio
 Maxim - Alexandr - Daniil - Polina - Sergey - Kirill - Vadim - Oleg
 
 ## Team UVC
-[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_UVC.jpg?raw=true)](#)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_UVC.jpg?raw=true)](https://youtu.be/vsV8t7eYOrM)
 Ekaterina - Nikita Mitasow - Egor - Nikita Mikhalin - Andrew - Irina - Alexandr - Andrew Chudov
  
 # Jury
