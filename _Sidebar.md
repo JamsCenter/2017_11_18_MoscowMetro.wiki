@@ -19,7 +19,7 @@ Ion - Sabin - Recardo - Marium - Emma - Stephen - Uli
 Igor - Blagoico
 
 ## Team ISD
-[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_ISD.jpg?raw=true)](#)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_ISD.jpg?raw=true)](https://youtu.be/BCPbofqEaQs)
 Thomas - Geert - Marija
 
 ## Crowd Management
