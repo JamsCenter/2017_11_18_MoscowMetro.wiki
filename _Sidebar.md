@@ -1,7 +1,7 @@
 # #MoscowMetro      
 [![](http://img.youtube.com/vi/lU5s2OqBUQM/mqdefault.jpg)](https://youtu.be/lU5s2OqBUQM)       
-[MoscowMetro Trailer](https://youtu.be/lU5s2OqBUQM) - [Live stream](https://www.twitch.tv/videos/202872443)  
-[Twitter #Y4PTHackathon #MoscowMetro](https://twitter.com/search?q=y4pthackathon%20moscow&src=typd)          
+[MoscowMetro Trailer](https://youtu.be/lU5s2OqBUQM) - [Live stream](https://www.twitch.tv/videos/202872443)      
+[#Y4PTHackathon #MoscowMetro](https://twitter.com/search?q=y4pthackathon%20moscow&src=typd)             
 
 ## 1er Potunhol
 [![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/1_Final.jpg?raw=true)](#)
