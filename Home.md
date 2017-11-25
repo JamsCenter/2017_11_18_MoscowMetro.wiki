@@ -28,6 +28,9 @@ An extended version of the current app from Moscow Metro, one solution for: Feed
 - [Ion Morozan Trailer](https://www.facebook.com/ion.morozan/posts/1733778856666509)
 - [Y4PT Trailer](https://youtu.be/lU5s2OqBUQM)
 
+## Tools
+- [Market Fit](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/PocketCoach_V000_%20PitchTips_23Nv2017.pdf)
+
 
 ## More information
 [![](https://scontent-arn2-1.xx.fbcdn.net/v/t1.0-9/23754973_10214936340031673_94190270321766690_n.jpg?oh=0e66618167bcdb9383de4fa22f85740f&oe=5AA2B99C)](http://www.jams.center/contact)
