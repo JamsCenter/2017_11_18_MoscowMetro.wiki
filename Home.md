@@ -1,7 +1,7 @@
 # Y4PTHackathon: MoscowMetro 
 
 ## What is a hackathon 
-"A hackathon is an event gathering people to create viable (in this case technological) solutions to problems in a short time - in this case public transport problems in Moscow. Y4PT organise global hackathons - gatherinf young developers from all over the world to join forces and bring different perspectives. Its a powerful thing in this time of weedy parochialism!" by [Laura Trevail](https://www.facebook.com/lhtrevail?fref=ufi) ([Source](https://www.facebook.com/lhtrevail/posts/10156258382552662?comment_id=10156259528012662&notif_id=1511441187514781&notif_t=feed_comment_reply))
+"A hackathon is an event gathering people to create viable (in this case technological) solutions to problems in a short time - in this case public transport problems in Moscow. Y4PT organise global hackathons - gathering young developers from all over the world to join forces and bring different perspectives. Its a powerful thing in this time of weedy parochialism!" by [Laura Trevail](https://www.facebook.com/lhtrevail?fref=ufi) ([Source](https://www.facebook.com/lhtrevail/posts/10156258382552662?comment_id=10156259528012662&notif_id=1511441187514781&notif_t=feed_comment_reply))
 
 
 ## Winners
