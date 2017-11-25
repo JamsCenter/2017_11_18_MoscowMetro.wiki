@@ -45,7 +45,7 @@ Ekaterina - Nikita Mitasow - Egor - Nikita Mikhalin - Andrew - Irina - Alexandr 
 - Alessandra Gorini
 
 # Contact
-- [John Monks](https://www.linkedin.com/in/johnmonkscurve/)
-- [Sebastian Pernet](https://www.linkedin.com/in/linkediner/)
 - [Alessandra Gorini](https://www.linkedin.com/in/alessandra-gorini-69351a5/)
+- [Sebastian Pernet](https://www.linkedin.com/in/linkediner/)
+- [John Monks](https://www.linkedin.com/in/johnmonkscurve/)
 - [Strée Eloi](https://www.linkedin.com/in/jamscenter)
