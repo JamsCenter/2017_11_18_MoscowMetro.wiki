@@ -24,7 +24,7 @@ Igor - Blagoico
 Thomas - Geert - Marija
 
 ## Crowd Management
-[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_CrowdManagement.jpg?raw=true)](#)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_CrowdManagement.jpg?raw=true)](https://youtu.be/CayE-faQEOo)
 John - Silvio - Massimo - Ignacio
 
 ## Team MPT
