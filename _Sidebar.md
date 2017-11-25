@@ -3,35 +3,35 @@
 [MoscowMetro Trailer](https://youtu.be/lU5s2OqBUQM) - [Live stream](https://www.twitch.tv/videos/202872443)            
 
 ## 1er Potunhol
-![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/1_Final.jpg?raw=true)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/1_Final.jpg?raw=true)](#)
 Andre - Luis - Bernard - Fernando - Esteven - Vreixo
 
 ## 2nd Selling Red
-![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/2_Final.jpg?raw=true)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/2_Final.jpg?raw=true)](https://youtu.be/1sx5cf2FZtc)
 Guseym - Nik - Stas - Dmitry -Vladislav
 
 ## 3rd Pomoshnik
-![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/3_Final.jpg?raw=true)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/3_Final.jpg?raw=true)](#)
 Ion - Sabin - Recardo - Marium - Emma - Stephen - Uli
 
 ## INELLIPSE
-![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_INELLIPSE.jpg?raw=true)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_INELLIPSE.jpg?raw=true)](#)
 Igor - Blagoico
 
 ## Team ISD
-![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_ISD.jpg?raw=true)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_ISD.jpg?raw=true)](#)
 Thomas - Geert - Marija
 
 ## Crowd Management
-![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_CrowdManagement.jpg?raw=true)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_CrowdManagement.jpg?raw=true)](#)
 John - Silvio - Massimo - Ignacio
 
 ## Team MPT
-![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_MPT.jpg?raw=true)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_MPT.jpg?raw=true)](#)
 Maxim - Alexandr - Daniil - Polina - Sergey - Kirill - Vadim - Oleg
 
 ## Team UVC
-![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_UVC.jpg?raw=true)
+[![](https://github.com/JamsCenter/2017_11_18_MoscowMetro/blob/master/WebRef/Final_UVC.jpg?raw=true)](#)
 Ekaterina - Nikita Mitasow - Egor - Nikita Mikhalin - Andrew - Irina - Alexandr - Andrew Chudov
  
 # Jury
