@@ -14,16 +14,16 @@ Ion - Sabin - Recardo - Marium - Emma - Stephen - Uli
 ## INELLIPSE
 Igor - Blagoico
 
-## ISP
+## Team ISP
 Thomas - Geert - Marija
 
 ## Crowd Management
 John - Silvio - Massimo - Ignacio
 
-## MPT
+## Team MPT
 Maxim - Alexandr - Daniil - Polina - Sergey - Kirill - Vadim - Oleg
 
-## UVC
+## Team UVC
 Ekaterina - Nikita Mitasow - Egor - Nikita Mikhalin - Andrew - Irina - Alexandr - Andrew Chudov
  
 # Jury
