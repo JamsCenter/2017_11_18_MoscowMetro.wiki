@@ -33,6 +33,7 @@ An extended version of the current app from Moscow Metro, one solution for: Feed
 _Participant of the MetroMoscow I wrote this article to promote the teams and their projects._      
 _Feel free to contact the Y4PT organisation to enter in contact with the teams_    
 _And to privide me any information you would like me to add in this write-up_      
+           
 [![](https://scontent-arn2-1.xx.fbcdn.net/v/t1.0-9/23754973_10214936340031673_94190270321766690_n.jpg?oh=0e66618167bcdb9383de4fa22f85740f&oe=5AA2B99C)](http://www.jams.center/contact)      
 Éloi Strée - eloi@jams.center - 0032 488 757 684
 
